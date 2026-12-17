@@ -1,0 +1,78 @@
+decision_id,reviewer_id,decision,action,teacher_edited,scenario_topic,flag_types,flag_categories
+D001,R02,accepted,create,0,Pendulum,Dynamic correctness threshold,Low
+D002,R01,accepted,revise,0,Moon phases,"Engagement risk (too fast, question) | Engagement risk (too slow, question) | Extreme correctness pattern",Low | Moderate
+D003,R05,accepted,create,0,Pendulum,,
+D004,R04,accepted,create,0,Pendulum,,
+D005,R02,rejected,revise,0,Earth's annual journey,,
+D006,R01,rejected,revise,0,Moon phases,"Engagement risk (too slow, non-question)",High
+D007,R02,accepted,create,1,Pendulum,,
+D008,R02,accepted,revise,0,Pendulum,"Dynamic correctness threshold | Engagement risk (too slow, question)",Low
+D009,R01,rejected,revise,0,Moon phases,Dynamic correctness threshold,Low
+D010,R01,rejected,revise,0,Moon phases,"Engagement risk (too fast, non-question) | Engagement risk (too slow, non-question)",Low | Moderate
+D011,R05,accepted,create,0,Pendulum,,
+D012,R04,accepted,revise,0,Pendulum,,
+D013,R02,accepted,create,0,Earth's annual journey,,
+D014,R04,accepted,revise,0,Pendulum,,
+D015,R01,accepted,create,0,Moon phases,"Engagement risk (too slow, non-question)",Low
+D016,R04,accepted,create,0,Pendulum,,
+D017,R02,accepted,revise,1,Pendulum,,
+D018,R02,accepted,create,0,Pendulum,Extreme correctness pattern,Moderate
+D019,R02,accepted,revise,0,Pendulum,,
+D020,R02,rejected,skip,0,Galileo's observations,"Engagement risk (too slow, question)",Low
+D021,R06,accepted,create,0,Pendulum,,
+D022,R05,accepted,revise,0,Pendulum,,
+D023,R02,accepted,revise,0,Pendulum,"Engagement risk (too slow, non-question)",Moderate
+D024,R02,accepted,create,0,Pendulum,"Engagement risk (too slow, non-question)",High
+D025,R06,accepted,revise,0,Pendulum,,
+D026,R08,accepted,revise,0,Pendulum,,
+D027,R04,accepted,revise,0,Pendulum,,
+D028,R04,accepted,revise,0,Pendulum,,
+D029,R02,accepted,create,0,Pendulum,Dynamic correctness threshold,Low
+D030,R02,accepted,revise,0,Pendulum,Dynamic correctness threshold,Moderate
+D031,R08,accepted,revise,1,Pendulum,,
+D032,R02,accepted,create,1,Pendulum,,
+D033,R01,rejected,revise,0,Moon phases,"Engagement risk (too slow, non-question)",Moderate
+D034,R04,accepted,create,0,Pendulum,,
+D035,R06,accepted,create,0,Pendulum,,
+D036,R04,accepted,create,0,Pendulum,,
+D037,R05,accepted,create,0,Pendulum,,
+D038,R01,rejected,revise,0,Moon phases,"Engagement risk (too fast, question)",Low
+D039,R09,rejected,create,0,Pendulum,"Engagement risk (too slow, non-question)",High
+D040,R02,accepted,skip,0,Galileo's observations,"Engagement risk (too slow, non-question)",High
+D041,R06,accepted,revise,0,Pendulum,,
+D042,R06,accepted,revise,0,Pendulum,,
+D043,R08,accepted,create,1,Pendulum,,
+D044,R08,accepted,revise,0,Pendulum,,
+D045,R02,accepted,revise,0,Pendulum,,
+D046,R06,accepted,create,0,Pendulum,,
+D047,R03,accepted,create,0,Pendulum,,
+D048,R05,accepted,create,1,Pendulum,,
+D049,R02,accepted,revise,0,Pendulum,"Engagement risk (too fast, non-question) | Engagement risk (too slow, non-question)",High | Low
+D050,R02,accepted,create,0,Pendulum,Extreme correctness pattern,Moderate
+D051,R02,accepted,revise,0,Photoelectric effect,"Engagement risk (too fast, question) | Engagement risk (too slow, question) | Extreme correctness pattern",Low | Moderate
+D052,R02,accepted,create,1,Pendulum,,
+D053,R05,accepted,revise,1,Pendulum,,
+D054,R02,accepted,create,0,Pendulum,,
+D055,R06,accepted,create,0,Pendulum,,
+D056,R02,rejected,revise,0,Earth's annual journey,,
+D057,R02,accepted,revise,0,Pendulum,,
+D058,R05,accepted,revise,0,Pendulum,,
+D059,R04,accepted,create,0,Pendulum,,
+D060,R01,rejected,revise,0,Moon phases,"Engagement risk (too fast, question) | Engagement risk (too slow, question)",High | Moderate
+D061,R05,accepted,revise,1,Pendulum,,
+D062,R02,accepted,create,0,Pendulum,Dynamic correctness threshold,Low
+D063,R04,accepted,create,0,Pendulum,,
+D064,R02,accepted,create,0,Pendulum,,
+D065,R06,accepted,create,0,Pendulum,,
+D066,R06,accepted,create,0,Pendulum,,
+D067,R01,rejected,create,0,Moon phases,"Dynamic correctness threshold | Engagement risk (too fast, question) | Engagement risk (too slow, question) | Extreme correctness pattern",High | Moderate
+D068,R05,accepted,create,0,Pendulum,,
+D069,R02,accepted,create,0,Pendulum,,
+D070,R07,accepted,create,1,Pendulum,,
+D071,R01,accepted,revise,0,Moon phases,"Engagement risk (too fast, non-question) | Engagement risk (too slow, non-question)",Low | Moderate
+D072,R05,accepted,create,0,Pendulum,,
+D073,R02,accepted,revise,0,Pendulum,"Engagement risk (too slow, non-question)",High
+D074,R02,accepted,create,1,Pendulum,"Engagement risk (too fast, question) | Engagement risk (too slow, question)",High | Low
+D075,R06,accepted,revise,0,Pendulum,,
+D076,R02,accepted,create,0,Photoelectric effect,"Dynamic correctness threshold | Engagement risk (too slow, question)",High | Low
+D077,R01,rejected,revise,0,Moon phases,"Engagement risk (too fast, question) | Engagement risk (too slow, question)",High | Low

@@ -1,0 +1,11 @@
+teacher_id,specialty_group,tech_knowledge,used_similar_tool,satisfaction,learning_impact,goals_faster,usability_understand,usability_review_efficient,validity,trust,explainability,accountability,fairness,privacy,security,fear_replace_teachers
+T01,Other STEM,3,No,4,4,3,5,4,5,5,5,5,5,1,5,4
+T02,Other STEM,4,Yes,5,5,5,5,4,4,4,4,4,3,4,5,1
+T03,Physics/Chemistry,2,No,5,5,3,5,5,5,4,4,3,5,2,5,2
+T04,Physics/Chemistry,3,Yes,5,4,4,3,5,4,3,4,5,3,5,4,1
+T05,Physics/Chemistry,4,No,4,4,4,4,4,4,4,3,4,3,3,4,2
+T06,Physics/Chemistry,3,No,4,4,4,3,3,3,3,3,5,3,4,4,1
+T07,Physics/Chemistry,4,No,3,3,3,4,2,4,2,1,1,4,4,3,1
+T08,Physics/Chemistry,4,No,4,4,3,4,4,4,3,4,4,4,5,5,2
+T09,Physics/Chemistry,4,No,4,5,5,4,4,3,4,3,3,3,5,4,2
+T10,Other STEM,3,No,4,4,4,4,5,4,4,5,4,4,4,2,3

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Data for: Teacher Judgment as Reward: Reinforcement Learning from Human Feedback for Adaptive Learning Pathways in STEM Education"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-17
+license: CC-BY-4.0
+repository: "https://github.com/xerew/teacher-reward-cmab-stem-ibl"
+authors:
+  - family-names: "Grammatikos"
+    given-names: "Nikolaos Antonios"
+    affiliation: "Department of Informatics, University of Piraeus, Piraeus, Greece"
+  - family-names: "Apostolou"
+    given-names: "Dimitrios"
+    affiliation: "Department of Informatics, University of Piraeus, Piraeus, Greece"
+  - family-names: "Anagnostopoulou"
+    given-names: "Evangelia"
+    affiliation: "Information Management Unit, Institute of Communication and Computer Systems, National Technical University of Athens, Athens, Greece"
+  - family-names: "Mentzas"
+    given-names: "Gregoris"
+    affiliation: "Information Management Unit, Institute of Communication and Computer Systems, National Technical University of Athens, Athens, Greece"
+# doi: add the Zenodo DOI after the first release

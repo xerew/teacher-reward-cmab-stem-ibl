@@ -1,0 +1,21 @@
+flag_type,category,action,q_value
+Dynamic correctness threshold,High,create,-0.2
+Dynamic correctness threshold,Low,create,0.488
+Dynamic correctness threshold,Low,revise,-0.04
+Dynamic correctness threshold,Moderate,revise,0.2
+"Engagement risk (too fast, non-question)",Low,revise,-0.04
+"Engagement risk (too fast, non-question)",Moderate,revise,0.2
+"Engagement risk (too fast, question)",Low,create,0.2
+"Engagement risk (too fast, question)",Low,revise,-0.36
+"Engagement risk (too fast, question)",Moderate,create,-0.2
+"Engagement risk (too fast, question)",Moderate,revise,-0.04
+"Engagement risk (too slow, non-question)",High,create,-0.04
+"Engagement risk (too slow, non-question)",High,revise,0.088
+"Engagement risk (too slow, non-question)",Low,create,0.2
+"Engagement risk (too slow, non-question)",Low,revise,0.2
+"Engagement risk (too slow, non-question)",Moderate,revise,-0.232
+"Engagement risk (too slow, question)",High,create,-0.04
+"Engagement risk (too slow, question)",High,revise,-0.36
+"Engagement risk (too slow, question)",Low,revise,0.36
+Extreme correctness pattern,Moderate,create,0.088
+Extreme correctness pattern,Moderate,revise,0.2

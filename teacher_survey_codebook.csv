@@ -1,0 +1,17 @@
+column,questionnaire_item
+specialty_group,"Specialty in education (grouped: Physics/Chemistry, Other STEM)"
+tech_knowledge,What is your level of technological knowledge?
+used_similar_tool,Have you used a similar tool in the past?
+satisfaction,"Overall, I am satisfied with the learning recommendations provided by the AI."
+learning_impact,The AI learning recommendations have the potential to positively impact student learning outcomes.
+goals_faster,The AI learning recommendations can help students achieve their learning goals faster.
+usability_understand,The AI learning recommendations provided by the platform were simple and easy to understand and apply.
+usability_review_efficient,"The process of reviewing, accepting, or rejecting AI recommendations was straightforward and efficient."
+validity,The AI learning recommendations provided by the system are valid and accurate.
+trust,I trust the AI learning recommendations provided by the system.
+explainability,AI learning recommendations provided clear justifications for why they were made.
+accountability,It was clear that teachers are responsible for the learning outcomes as they review the AI learning recommendations.
+fairness,The AI learning recommendations were fair and free from bias.
+privacy,"AI learning recommendations are only visible to teachers, preserving privacy."
+security,AI recommendations are handled in a way that safeguards sensitive student data.
+fear_replace_teachers,I fear that the AI learning recommendation system might replace the role of teachers.
